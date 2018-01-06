@@ -19,8 +19,6 @@ It should work with either [this](https://github.com/fancoder/cryptonote-univers
 
 Note that you can only refresh once per minute manually. There is also a 5 minute background process that will run if the app is open (even if minimized) that will refresh and send notifications for new blocks.
 
-Note that you can only refresh once per minute manually. There is also a 5 minute background process that will run if the app is open (even if minimized, but not if closed) that will refresh and send notifications for new blocks.
-
 Sample what it looks like:
 
 ![](https://i.imgur.com/SK144sn.png)
