@@ -1,7 +1,9 @@
 Welcome to the MineMonitor wiki!
 
 # MineMonitor
-Monitor user stats for available cryptonote-universal-pool stats
+Monitor user stats for available cryptonote-universal-pool stats.
+
+This should be for versions 4.4.* and greater. Other versions may have issues with some SSL certificates.
 
 It should work with either [this](https://github.com/fancoder/cryptonote-universal-pool) or [this](https://github.com/zone117x/node-cryptonote-pool), though you will need to confirm on a case by case basis.
 
