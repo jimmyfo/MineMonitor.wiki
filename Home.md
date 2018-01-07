@@ -10,6 +10,7 @@ It should work with either [this](https://github.com/fancoder/cryptonote-univers
 * Enter the stats URL for your pool 
     * Note that you should use the "stats" end point, not "live_stats"
         * Examples would be [https://www.durinsmine.com](https://www.durinsmine.com:9119/stats) or [https://minexmr.com](https://p5.minexmr.com/stats)
+        * If you're looking for your site's URL, open the developer console on your browser and look at the network tab when you refresh the page. There will be a "stats" endpoint - that is likely your site's pool stats, and replacing "stats" with "stats_address?address=" will likely be your user stats.
 * Enter the user stats URL for your pool (your address will be appended to the end)
 * Enter your payment address
     * XMR and Aeon have been tested
