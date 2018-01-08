@@ -14,6 +14,8 @@ It should work with either [this](https://github.com/fancoder/cryptonote-univers
         * Examples would be [https://www.durinsmine.com](https://www.durinsmine.com:9119/stats) or [https://minexmr.com](https://p5.minexmr.com/stats)
         * If you're looking for your site's URL, open the developer console on your browser and look at the network tab when you refresh the page. There will be a "stats" endpoint - that is likely your site's pool stats, and replacing "stats" with "stats_address?address=" will likely be your user stats.
 * Enter the user stats URL for your pool (your address will be appended to the end)
+* Choose if/how frequently you want to receive notifications for blocks found, blocks matured, and payments
+    * Notifications only run when app is open/minimized for security purposes
 * Enter your payment address
     * XMR and Aeon have been tested
 
@@ -29,4 +31,4 @@ Sample what it looks like:
 
 And the edit settings screen:
 
-![](https://i.imgur.com/AhhN1a0.png)
+![](https://i.imgur.com/VtnzMHz.png)
